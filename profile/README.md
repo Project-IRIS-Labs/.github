@@ -76,3 +76,7 @@ DEDALE Windows 로그 기반 6개 평가 세트를 사용했습니다. 각 세�
 ## Dataset
 
 평가 자료는 [DEDALE dataset](https://dedale.inria.fr/download.html)을 기반으로 합니다. 재현용 평가 데이터와 해시는 [IRIS Evaluation Dataset v1.0.0](https://github.com/Project-IRIS-Labs/eval-bench/releases/tag/eval-v1.0.0)에서 제공합니다.
+
+## Contributors
+- YoungJin Ban ([amier_ge](https://amier.ge/about))
+- JaeYoon Lee (l2e.ajyoon@gmail.com)
